@@ -7,9 +7,9 @@ Deterministic, stdlib only, no network, no wall clock.
 import os
 
 SENTENCE = (
-    "Sorry about your coffee, but my paws were simply following the "
-    "sunbeam across your keyboard, and honestly the laptop has never "
-    "smelled this good."
+    "Sorry about your coffee, but the cup was parked exactly where "
+    "my tail was headed, and now your keyboard finally smells like "
+    "a café."
 )
 
 
